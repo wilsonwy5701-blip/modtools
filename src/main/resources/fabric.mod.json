@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "modtools",
+  "version": "1.0.0",
+  "name": "ModTools",
+  "environment": "*",
+  "entrypoints": { "main": ["modtools.ModTools"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
